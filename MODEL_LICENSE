@@ -1,0 +1,73 @@
+Topqir Evaluation License, version 1.0
+
+Copyright (c) 2026 rustam1221
+
+1. Definitions
+
+"Model" means the Topqir model weights, tokenizer and configuration files in
+any format published in the repository rustam1221/topqir-uzbek-embedding.
+
+"Derivative" means any model made from the Model, including a fine-tuned,
+distilled, quantized, pruned, merged or converted version, and any model
+trained on the Model's outputs.
+
+"Licensor" means the copyright holder named above.
+
+"Evaluation Use" means testing, benchmarking, research, teaching, personal
+projects that earn no revenue, and prototypes that are not run in production.
+
+"Commercial Use" means any use that is not Evaluation Use, including:
+  (a) running the Model or a Derivative in production for a business,
+      whether in a product or service offered to others or in internal
+      operations;
+  (b) selling, renting, sublicensing or hosting the Model or a Derivative,
+      or offering access to it as a paid service;
+  (c) training, fine-tuning or distilling a Derivative that is intended for
+      any use listed in (a) or (b);
+  (d) using vectors or other outputs of the Model in a system covered by
+      (a) or (b).
+
+2. Free grant for Evaluation Use
+
+The Licensor grants you a free, worldwide, non-exclusive, non-transferable
+license to download, run, copy and modify the Model, and to create
+Derivatives, for Evaluation Use only.
+
+3. Commercial Use
+
+Commercial Use requires a separate written commercial license from the
+Licensor. Without one, you have no right to make Commercial Use of the Model
+or of any Derivative.
+
+To ask for a commercial license, open a discussion in the Community tab of
+https://huggingface.co/rustam1221/topqir-uzbek-embedding.
+
+4. Redistribution
+
+You may share unmodified copies of the Model and your Derivatives only if:
+  (a) you share them free of charge and under this same license;
+  (b) you include this file unchanged;
+  (c) you state clearly what you changed, if anything;
+  (d) you keep the name of the original Model and a link to its repository.
+
+5. Third-party components
+
+The Model is based on hotchpotch/bekko-embedding-v1-a25m, released under the
+MIT license. It was trained on passages from Digitaluz/uzbek-language-corpus
+(ODC-By) and MIRACL (Apache 2.0), with BAAI/bge-m3 (MIT), Metric-AI/UTE-1
+(Apache 2.0) and BAAI/bge-reranker-v2-m3 (Apache 2.0) as teachers. These
+notices must be kept in any copy of the Model or of a Derivative.
+
+6. Termination
+
+This license ends automatically if you break any of its terms. When it ends,
+you must stop using the Model and all Derivatives and delete your copies.
+
+7. No warranty
+
+THE MODEL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE MODEL OR THE USE OF OR OTHER DEALINGS IN THE MODEL.

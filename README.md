@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="Topqir: compact Uzbek text embeddings" width="720">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rustammdev/topqir-embedding/main/assets/banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/rustammdev/topqir-embedding/main/assets/banner-light.svg" alt="Topqir: compact Uzbek text embeddings" width="720">
   </picture>
 </p>
 
@@ -9,19 +9,20 @@
   <a href="https://huggingface.co/rustam1221/topqir-uzbek-embedding"><img alt="Model on Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20Model-topqir--uzbek--embedding-ffb000"></a>
   <a href="https://huggingface.co/spaces/rustam1221/topqir-demo"><img alt="Live demo" src="https://img.shields.io/badge/Demo-try%20it%20live-2563eb"></a>
   <a href="https://github.com/rustammdev/topqir-embedding/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/rustammdev/topqir-embedding/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://pypi.org/project/topqir/"><img alt="PyPI" src="https://img.shields.io/pypi/v/topqir"></a>
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-3776ab">
-  <a href="LICENSE"><img alt="Code license: MIT" src="https://img.shields.io/badge/code-MIT-16a34a"></a>
-  <a href="MODEL_LICENSE"><img alt="Model license: Topqir Evaluation License" src="https://img.shields.io/badge/model-evaluation%20license-64748b"></a>
+  <a href="https://github.com/rustammdev/topqir-embedding/blob/main/LICENSE"><img alt="Code license: MIT" src="https://img.shields.io/badge/code-MIT-16a34a"></a>
+  <a href="https://github.com/rustammdev/topqir-embedding/blob/main/MODEL_LICENSE"><img alt="Model license: Topqir Evaluation License" src="https://img.shields.io/badge/model-evaluation%20license-64748b"></a>
 </p>
 
 <p align="center">
   <a href="#quick-start">Quick start</a> ·
   <a href="#results">Results</a> ·
-  <a href="docs/usage.md">Usage guide</a> ·
-  <a href="examples/">Examples</a> ·
-  <a href="docs/benchmarks.md">Benchmarks</a> ·
-  <a href="docs/faq.md">FAQ</a> ·
-  <a href="README.uz.md">O'zbekcha</a>
+  <a href="https://github.com/rustammdev/topqir-embedding/blob/main/docs/usage.md">Usage guide</a> ·
+  <a href="https://github.com/rustammdev/topqir-embedding/tree/main/examples/">Examples</a> ·
+  <a href="https://github.com/rustammdev/topqir-embedding/blob/main/docs/benchmarks.md">Benchmarks</a> ·
+  <a href="https://github.com/rustammdev/topqir-embedding/blob/main/docs/faq.md">FAQ</a> ·
+  <a href="https://github.com/rustammdev/topqir-embedding/blob/main/README.uz.md">O'zbekcha</a>
 </p>
 
 ---
@@ -52,19 +53,19 @@ Accuracy@1 in percent: the share of queries for which the correct passage ranks 
 | Belebele, English | 900 / 488 | 90.6 | **91.3** | |
 | Model size | | **68 MB** | 2.2 GB | |
 
-The Belebele and Uzbek news rows can be reproduced with one command, see [Benchmarks](docs/benchmarks.md). With 84 natural queries, the gap to bge-m3 on that benchmark is within the confidence interval. Russian is clearly weaker than in large multilingual models.
+The Belebele and Uzbek news rows can be reproduced with one command, see [Benchmarks](https://github.com/rustammdev/topqir-embedding/blob/main/docs/benchmarks.md). With 84 natural queries, the gap to bge-m3 on that benchmark is within the confidence interval. Russian is clearly weaker than in large multilingual models.
 
 ## Installation
 
 ```bash
-pip install "topqir @ git+https://github.com/rustammdev/topqir-embedding"
+pip install topqir
 ```
 
 For CPU servers, add the int8 runtime of your choice:
 
 ```bash
-pip install "topqir[openvino] @ git+https://github.com/rustammdev/topqir-embedding"
-pip install "topqir[onnx] @ git+https://github.com/rustammdev/topqir-embedding"
+pip install "topqir[openvino]"
+pip install "topqir[onnx]"
 ```
 
 Python 3.10 or newer. The model is downloaded from Hugging Face on first use.
@@ -117,7 +118,7 @@ model = Topqir(backend="openvino")
 | `openvino` | `openvino/openvino_model_qint8.xml` | **68 MB** | 4.8 / 3.8 ms | CPU server, Intel or AMD |
 | `onnx` | `onnx/model_quantized.onnx` | 69 MB | 3.9 / 2.7 ms | CPU server, or you already use ONNX Runtime |
 
-Latency is for one query on an Intel Core Ultra 5 245KF. The int8 files score within 0.6 points of the full model on every benchmark. Measure your own hardware with [`benchmarks/speed.py`](benchmarks/speed.py).
+Latency is for one query on an Intel Core Ultra 5 245KF. The int8 files score within 0.6 points of the full model on every benchmark. Measure your own hardware with [`benchmarks/speed.py`](https://github.com/rustammdev/topqir-embedding/blob/main/benchmarks/speed.py).
 
 ## More usage
 
@@ -156,20 +157,20 @@ topqir search passages.txt "metro qachon ochilgan" -k 3
 topqir --backend openvino embed passages.txt > vectors.jsonl
 ```
 
-The full guide is in [docs/usage.md](docs/usage.md).
+The full guide is in [docs/usage.md](https://github.com/rustammdev/topqir-embedding/blob/main/docs/usage.md).
 
 ## Examples
 
 | Example | What it shows |
 |---|---|
-| [Quick start](examples/01_quickstart.py) | Index and search, Cyrillic query over Latin documents |
-| [Sentence Transformers](examples/02_sentence_transformers.py) | The model without this package |
-| [CPU int8](examples/03_cpu_int8.py) | Latency of PyTorch, ONNX and OpenVINO on your CPU |
-| [Matryoshka](examples/04_matryoshka.py) | 256 and 128 dimensional vectors |
-| [Long documents](examples/05_long_documents.py) | Chunking before indexing |
-| [RAG with Qdrant](examples/06_rag_qdrant.py) | Vector database and prompt building |
-| [API server](examples/07_api_server.py) | Embeddings over HTTP with FastAPI |
-| [JavaScript](examples/javascript/embed.mjs) | Node.js with transformers.js |
+| [Quick start](https://github.com/rustammdev/topqir-embedding/blob/main/examples/01_quickstart.py) | Index and search, Cyrillic query over Latin documents |
+| [Sentence Transformers](https://github.com/rustammdev/topqir-embedding/blob/main/examples/02_sentence_transformers.py) | The model without this package |
+| [CPU int8](https://github.com/rustammdev/topqir-embedding/blob/main/examples/03_cpu_int8.py) | Latency of PyTorch, ONNX and OpenVINO on your CPU |
+| [Matryoshka](https://github.com/rustammdev/topqir-embedding/blob/main/examples/04_matryoshka.py) | 256 and 128 dimensional vectors |
+| [Long documents](https://github.com/rustammdev/topqir-embedding/blob/main/examples/05_long_documents.py) | Chunking before indexing |
+| [RAG with Qdrant](https://github.com/rustammdev/topqir-embedding/blob/main/examples/06_rag_qdrant.py) | Vector database and prompt building |
+| [API server](https://github.com/rustammdev/topqir-embedding/blob/main/examples/07_api_server.py) | Embeddings over HTTP with FastAPI |
+| [JavaScript](https://github.com/rustammdev/topqir-embedding/blob/main/examples/javascript/embed.mjs) | Node.js with transformers.js |
 
 ## Model details
 
@@ -205,8 +206,8 @@ tests/          Unit tests
 
 ## License
 
-- **Code** in this repository: [MIT](LICENSE).
-- **Model weights**: [Topqir Evaluation License](MODEL_LICENSE).
+- **Code** in this repository: [MIT](https://github.com/rustammdev/topqir-embedding/blob/main/LICENSE).
+- **Model weights**: [Topqir Evaluation License](https://github.com/rustammdev/topqir-embedding/blob/main/MODEL_LICENSE).
   - Free for testing, benchmarking, research, teaching, personal projects that earn no revenue, and prototypes that are not in production.
   - Running the model in production for a business, selling or hosting it, and fine-tuning or distilling it for such use need a commercial license.
 

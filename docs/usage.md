@@ -15,7 +15,7 @@
 ## Install
 
 ```bash
-pip install "topqir @ git+https://github.com/rustammdev/topqir-embedding"
+pip install topqir
 ```
 
 | Extra | Adds | Install when |
@@ -26,7 +26,7 @@ pip install "topqir @ git+https://github.com/rustammdev/topqir-embedding"
 | `examples` | FastAPI, Uvicorn, Qdrant client | You run the scripts in `examples/` |
 | `dev` | pytest, ruff | You change the code |
 
-Combine extras with commas: `"topqir[openvino,examples] @ git+https://github.com/rustammdev/topqir-embedding"`.
+Combine extras with commas: `pip install "topqir[openvino,examples]"`.
 
 ## Load the model
 

@@ -8,6 +8,7 @@ Versions follow the model's version on Hugging Face.
 
 ## 1.1.2 (2026-12-18)
 
+- The package is on PyPI: `pip install topqir`.
 - Model card links to this repository. The package now pins model tag `v1.1.2`; earlier tags were removed from Hugging Face.
 
 ## 1.1.1 (2026-12-18)

@@ -5,7 +5,7 @@ Every number below is accuracy@1 in percent: the share of queries for which the 
 ## Reproduce
 
 ```bash
-pip install "topqir[benchmarks,openvino,onnx] @ git+https://github.com/rustammdev/topqir-embedding"
+pip install "topqir[benchmarks,openvino,onnx]"
 python benchmarks/retrieval.py
 ```
 

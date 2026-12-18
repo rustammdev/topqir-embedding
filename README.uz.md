@@ -45,13 +45,13 @@ Belebele va yangiliklar natijalarini bitta buyruq bilan qayta chiqarish mumkin: 
 ## O'rnatish
 
 ```bash
-pip install "topqir @ git+https://github.com/rustammdev/topqir-embedding"
+pip install topqir
 ```
 
 Protsessorda ishlatish uchun int8 muhitini qo'shing:
 
 ```bash
-pip install "topqir[openvino] @ git+https://github.com/rustammdev/topqir-embedding"
+pip install "topqir[openvino]"
 ```
 
 Python 3.10 yoki undan yangi. Model birinchi ishlatishda Hugging Face'dan yuklab olinadi.

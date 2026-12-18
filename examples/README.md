@@ -3,7 +3,7 @@
 Every file runs as it is. Install the extras once:
 
 ```bash
-pip install "topqir[openvino,onnx,examples] @ git+https://github.com/rustammdev/topqir-embedding"
+pip install "topqir[openvino,onnx,examples]"
 ```
 
 | File | What it shows |

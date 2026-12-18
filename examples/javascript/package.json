@@ -1,0 +1,7 @@
+{
+  "name": "topqir-javascript-example",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node embed.mjs" },
+  "dependencies": { "@huggingface/transformers": "^4.0.0" }
+}

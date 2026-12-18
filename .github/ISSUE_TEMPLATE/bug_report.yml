@@ -1,0 +1,26 @@
+name: Bug report
+description: Something in the package, an example or a benchmark script does not work
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened
+      description: What you ran, what you expected and what you got. Include the full error message.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Code to reproduce
+      render: python
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Runtime
+      options: [PyTorch, OpenVINO, ONNX Runtime, transformers.js, Other]
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Versions
+      description: Python, sentence-transformers, operating system and CPU or GPU

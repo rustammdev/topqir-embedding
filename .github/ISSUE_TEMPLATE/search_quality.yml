@@ -1,0 +1,23 @@
+name: Search quality
+description: The model ranked the wrong passage first
+labels: [quality]
+body:
+  - type: input
+    attributes:
+      label: Query
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Passage you expected
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Passage that ranked first
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Runtime and vector size
+      description: For example OpenVINO int8, 384 dimensions

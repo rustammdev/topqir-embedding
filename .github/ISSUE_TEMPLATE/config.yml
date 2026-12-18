@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Commercial license
+    url: https://huggingface.co/rustam1221/topqir-uzbek-embedding/discussions
+    about: Ask for a commercial license in the model's Community tab.
+  - name: Try the demo
+    url: https://huggingface.co/spaces/rustam1221/topqir-demo
+    about: Search 120,000 Uzbek passages in the browser.

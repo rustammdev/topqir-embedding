@@ -1,0 +1,24 @@
+# Changelog
+
+Versions follow the model's version on Hugging Face.
+
+- **Major** (v1 → v2): new weights. Vectors change, so existing indexes must be rebuilt.
+- **Minor** (v1.0 → v1.1): same weights, new formats or features. Safe to update.
+- **Patch** (v1.1.0 → v1.1.1): documentation or configuration only.
+
+## 1.1.1 (2026-12-18)
+
+- First release of this repository: the `topqir` Python package, examples and benchmark scripts.
+- Model card: shorter training section.
+
+## 1.1.0 (2026-12-18)
+
+- The model is now released under the Topqir Evaluation License: free for testing and research, commercial use needs a license.
+
+## 1.0.1 (2026-12-18)
+
+- Model card links to the demo Space.
+
+## 1.0.0 (2026-12-18)
+
+- First public release of the model: PyTorch, OpenVINO and ONNX files, each in a full and an int8 variant.

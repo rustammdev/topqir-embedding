@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use Topqir, please cite it as below."
+title: "Topqir: a compact Uzbek text embedding model"
+type: software
+authors:
+  - name: "rustam1221"
+year: 2026
+version: "1.1.1"
+date-released: "2026-12-18"
+url: "https://huggingface.co/rustam1221/topqir-uzbek-embedding"
+repository-code: "https://github.com/rustammdev/topqir-embedding"
+keywords:
+  - uzbek
+  - text embeddings
+  - semantic search
+  - retrieval

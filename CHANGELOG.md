@@ -4,7 +4,11 @@ Versions follow the model's version on Hugging Face.
 
 - **Major** (v1 → v2): new weights. Vectors change, so existing indexes must be rebuilt.
 - **Minor** (v1.0 → v1.1): same weights, new formats or features. Safe to update.
-- **Patch** (v1.1.0 → v1.1.1): documentation or configuration only.
+- **Patch** (v1.1.1 → v1.1.2): documentation or configuration only.
+
+## 1.1.2 (2026-12-18)
+
+- Model card links to this repository. The package now pins model tag `v1.1.2`; earlier tags were removed from Hugging Face.
 
 ## 1.1.1 (2026-12-18)
 

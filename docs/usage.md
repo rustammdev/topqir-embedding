@@ -44,7 +44,7 @@ model = Topqir(device="cuda")
 | `backend` | `torch`, `openvino`, `onnx` | `torch` | Which model file and runtime to use |
 | `dimensions` | 384, 256, 128 | 384 | Vector size |
 | `device` | `cpu`, `cuda`, ... | chosen automatically | Where PyTorch runs the model |
-| `revision` | a model tag | `v1.1.1` | Model version on Hugging Face |
+| `revision` | a model tag | `v1.1.2` | Model version on Hugging Face |
 
 `openvino` and `onnx` load the int8 files (68 and 69 MB). They are the right choice on a CPU: about 3 times faster than PyTorch on one thread, with accuracy within 0.6 points.
 
@@ -162,17 +162,17 @@ Cyrillic to Latin conversion also runs inside the JavaScript tokenizer. See [`ex
 
 ## Pin a version
 
-Every model release is a tag on Hugging Face. The package pins `v1.1.1` by default so that an update never changes the vectors in an existing index without you asking for it.
+Every model release is a tag on Hugging Face. The package pins `v1.1.2` by default so that an update never changes the vectors in an existing index without you asking for it.
 
 ```python
-model = Topqir(revision="v1.1.1")
+model = Topqir(revision="v1.1.2")
 ```
 
 A new major version (v2) means new weights: rebuild your indexes when you move to it.
 
 ## API reference
 
-### `Topqir(backend="torch", dimensions=384, device=None, revision="v1.1.1", model_id=...)`
+### `Topqir(backend="torch", dimensions=384, device=None, revision="v1.1.2", model_id=...)`
 
 | Member | Description |
 |---|---|

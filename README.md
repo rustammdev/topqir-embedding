@@ -101,7 +101,7 @@ Topqir is a standard [Sentence Transformers](https://sbert.net) model:
 ```python
 from sentence_transformers import SentenceTransformer
 
-model = SentenceTransformer("rustam1221/topqir-uzbek-embedding", revision="v1.1.1")
+model = SentenceTransformer("rustam1221/topqir-uzbek-embedding", revision="v1.1.2")
 embeddings = model.encode(["Toshkent metrosi qachon ochilgan?"], normalize_embeddings=True)
 ```
 
@@ -182,7 +182,7 @@ The full guide is in [docs/usage.md](docs/usage.md).
 | Languages | Uzbek (Latin and Cyrillic), Russian, English |
 | Prefixes | None. Queries and documents are encoded the same way |
 | Recommended passage length | 80 to 120 words |
-| Model version | v1.1.1 |
+| Model version | v1.1.2 |
 
 Topqir is distilled from large multilingual embedding models and a cross-encoder reranker into a small encoder, then compressed for CPU inference. See the [model card](https://huggingface.co/rustam1221/topqir-uzbek-embedding) for data sources and attribution.
 

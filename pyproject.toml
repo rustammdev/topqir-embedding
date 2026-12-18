@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "topqir"
-version = "1.1.1"
+version = "1.1.2"
 description = "Compact Uzbek text embeddings for semantic search and RAG, in Latin and Cyrillic script"
 readme = "README.md"
 requires-python = ">=3.10"

@@ -2,7 +2,7 @@
 
 ### Can I use Topqir in my product?
 
-For testing, research, teaching, personal projects that earn no revenue and prototypes: yes, free of charge. Running it in production for a business, selling or hosting it, or fine-tuning it for such use needs a commercial license. Ask in the model's [Community tab](https://huggingface.co/rustam1221/topqir-uzbek-embedding/discussions). The exact terms are in [MODEL_LICENSE](../MODEL_LICENSE).
+For testing, research, teaching, personal projects that earn no revenue and prototypes: yes, free of charge. Running it in production for a business, selling or hosting it, or fine-tuning it for such use needs a commercial license. Write to email [rustamm.nuriddinov@gmail.com](mailto:rustamm.nuriddinov@gmail.com) or Telegram [@rustamcomm](https://t.me/rustamcomm). The exact terms are in [MODEL_LICENSE](../MODEL_LICENSE).
 
 The code in this repository is MIT and can be used anywhere.
 

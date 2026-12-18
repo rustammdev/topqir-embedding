@@ -126,4 +126,4 @@ To'liq qo'llanma: [docs/usage.md](docs/usage.md) (inglizcha). Misollar: [example
   - Bepul: sinov, benchmark, tadqiqot, ta'lim, daromad keltirmaydigan shaxsiy loyiha va ishlab chiqarishga chiqmagan prototip.
   - Tijorat litsenziyasi kerak: modelni biznesda ishlab chiqarishda ishlatish, sotish yoki xizmat sifatida taqdim etish, shu maqsadda qayta o'qitish yoki distillash.
 
-Tijorat litsenziyasi uchun model sahifasidagi [Community bo'limida](https://huggingface.co/rustam1221/topqir-uzbek-embedding/discussions) muhokama oching.
+**Tijorat litsenziyasi:** email [rustamm.nuriddinov@gmail.com](mailto:rustamm.nuriddinov@gmail.com) yoki Telegram [@rustamcomm](https://t.me/rustamcomm).

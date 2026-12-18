@@ -1,6 +1,6 @@
 from sentence_transformers import SentenceTransformer
 
-model = SentenceTransformer("rustam1221/topqir-uzbek-embedding", revision="v1.1.2")
+model = SentenceTransformer("rustam1221/topqir-uzbek-embedding", revision="v1.1.3")
 
 documents = [
     "Toshkent metrosi 1977-yilda ochilgan va Markaziy Osiyodagi birinchi metro hisoblanadi.",

@@ -4,7 +4,11 @@ Versions follow the model's version on Hugging Face.
 
 - **Major** (v1 → v2): new weights. Vectors change, so existing indexes must be rebuilt.
 - **Minor** (v1.0 → v1.1): same weights, new formats or features. Safe to update.
-- **Patch** (v1.1.1 → v1.1.2): documentation or configuration only.
+- **Patch** (v1.1.2 → v1.1.3): documentation or configuration only.
+
+## 1.1.3 (2026-12-18)
+
+- Contact for commercial licenses: email and Telegram, in the README and in `MODEL_LICENSE`.
 
 ## 1.1.2 (2026-12-18)
 

@@ -102,7 +102,7 @@ Topqir is a standard [Sentence Transformers](https://sbert.net) model:
 ```python
 from sentence_transformers import SentenceTransformer
 
-model = SentenceTransformer("rustam1221/topqir-uzbek-embedding", revision="v1.1.2")
+model = SentenceTransformer("rustam1221/topqir-uzbek-embedding", revision="v1.1.3")
 embeddings = model.encode(["Toshkent metrosi qachon ochilgan?"], normalize_embeddings=True)
 ```
 
@@ -183,7 +183,7 @@ The full guide is in [docs/usage.md](https://github.com/rustammdev/topqir-embedd
 | Languages | Uzbek (Latin and Cyrillic), Russian, English |
 | Prefixes | None. Queries and documents are encoded the same way |
 | Recommended passage length | 80 to 120 words |
-| Model version | v1.1.2 |
+| Model version | v1.1.3 |
 
 Topqir is distilled from large multilingual embedding models and a cross-encoder reranker into a small encoder, then compressed for CPU inference. See the [model card](https://huggingface.co/rustam1221/topqir-uzbek-embedding) for data sources and attribution.
 
@@ -211,7 +211,7 @@ tests/          Unit tests
   - Free for testing, benchmarking, research, teaching, personal projects that earn no revenue, and prototypes that are not in production.
   - Running the model in production for a business, selling or hosting it, and fine-tuning or distilling it for such use need a commercial license.
 
-To get a commercial license, open a discussion in the model's [Community tab](https://huggingface.co/rustam1221/topqir-uzbek-embedding/discussions).
+**Commercial license:** email [rustamm.nuriddinov@gmail.com](mailto:rustamm.nuriddinov@gmail.com) or Telegram [@rustamcomm](https://t.me/rustamcomm).
 
 ## Citation
 

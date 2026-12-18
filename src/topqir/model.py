@@ -5,7 +5,7 @@ import numpy as np
 from sentence_transformers import SentenceTransformer
 
 MODEL_ID = "rustam1221/topqir-uzbek-embedding"
-MODEL_REVISION = "v1.1.2"
+MODEL_REVISION = "v1.1.3"
 DIMENSIONS = (384, 256, 128)
 
 Backend = Literal["torch", "openvino", "onnx"]

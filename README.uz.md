@@ -22,6 +22,7 @@ Bu repozitoriyda `topqir` Python paketi, ishga tushirishga tayyor misollar va e'
 
 - **Haqiqiy o'zbekcha savollarda aniq.** 120 000 ta matn ichida tabiiy savollarda 58,3% aniqlik (birinchi o'rin). 30 marta katta `BAAI/bge-m3` modelida bu 53,6%.
 - **Bitta til, ikki yozuv.** Kirill tokenizer ichida lotinga o'tkaziladi. Aralash yozuvli matnlarni oldindan tayyorlash shart emas.
+- **Aralash o'zbekchani tushunadi.** Ichida ruscha yoki inglizcha so'z bor o'zbekcha savol, lotinda ham kirillda ham, kerakli hujjatni topadi.
 - **Kichik va tez.** int8 OpenVINO faylida 68 MB, bitta protsessor yadrosida har so'rovga 4,8 ms. GPU kerak emas.
 - **Matryoshka vektorlar.** 384, 256 yoki 128 o'lcham: indeks 3 martagacha kichrayadi.
 - **Hamma joyda ishlaydi.** PyTorch, OpenVINO, ONNX Runtime va transformers.js (Node.js va brauzer).
@@ -41,6 +42,30 @@ Birinchi o'rindagi aniqlik, foizda: to'g'ri matn birinchi bo'lib chiqqan savolla
 | Model hajmi | | **68 MB** | 2,2 GB | |
 
 Belebele va yangiliklar natijalarini bitta buyruq bilan qayta chiqarish mumkin: [Benchmarks](docs/benchmarks.md). Tabiiy savollar 84 ta bo'lgani uchun bge-m3 bilan farq statistik xato chegarasi ichida. Ruscha katta ko'p tilli modellarga qaraganda ancha sust.
+
+### Aralash tillar
+
+Belebele'da bir xil 488 matn va 900 savol har tilda bor, shuning uchun bir tildagi savolni boshqa tildagi matnlardan qidirish mumkin.
+
+| Savol → matn | **Topqir** | bge-m3 |
+|---|---|---|
+| o'zbekcha → o'zbekcha | 83,1 | 84,8 |
+| inglizcha → o'zbekcha | 73,6 | 79,4 |
+| o'zbekcha → inglizcha | 71,8 | 76,9 |
+| o'zbekcha → ruscha | 63,4 | 76,3 |
+| ruscha → o'zbekcha | 54,9 | 80,6 |
+| Uch til bitta indeksda, o'zbekcha savol | 84,2 | 85,9 |
+
+Bitta gap ichida ruscha yoki inglizcha so'z aralashgan o'zbekcha savollar ("Zarplatadan skolko nalog ushlab qolinadi?") 12 tadan qo'lda yozilgan savol bilan sinaldi. Birinchi o'rinda topilgani:
+
+| Savol | **Topqir** | bge-m3 |
+|---|---|---|
+| O'zbekcha + ruscha so'z, lotinda | 12 / 12 | 9 / 12 |
+| O'zbekcha + ruscha so'z, kirillda | 12 / 12 | 12 / 12 |
+| O'zbekcha + inglizcha so'z | 12 / 12 | 12 / 12 |
+| Ruscha savol, o'zbekcha hujjat | 9 / 12 | 11 / 12 |
+
+Bu sinov kichik: yo'nalishni ko'rsatadi, isbot emas. To'liq jadval: [Benchmarks](docs/benchmarks.md#mixed-languages).
 
 ## O'rnatish
 
@@ -115,7 +140,7 @@ To'liq qo'llanma: [docs/usage.md](docs/usage.md) (inglizcha). Misollar: [example
 ## Cheklovlar
 
 - **Matn uzunligi.** 320 tokengacha (100 ta o'zbekcha so'zga yaqin) matnlarda o'qitilgan.
-- **Ruscha** katta ko'p tilli modellarga qaraganda sust (Belebele: 75,0, bge-m3 da 90,0).
+- **Ruscha** katta ko'p tilli modellarga qaraganda sust (Belebele: 75,0, bge-m3 da 90,0). Eng zaif holat: to'liq ruscha savol bilan o'zbekcha hujjatni qidirish (54,9, bge-m3 da 80,6). O'zbekcha savol ichidagi ruscha so'zlar yaxshi ishlaydi.
 - **Vazifalar.** Faqat qidiruvda baholangan. Klasterlash va tasniflash o'lchanmagan.
 - **Soha.** O'qitish matnlari asosan veb, yangilik va ensiklopediya. Huquq, tibbiyot kabi sohalarda natija pastroq bo'lishi mumkin.
 

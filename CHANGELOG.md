@@ -6,6 +6,11 @@ Versions follow the model's version on Hugging Face.
 - **Minor** (v1.0 → v1.1): same weights, new formats or features. Safe to update.
 - **Patch** (v1.1.2 → v1.1.3): documentation or configuration only.
 
+## 1.1.4 (2026-12-21)
+
+- Mixed-language results: cross-lingual retrieval, one index with three languages and queries that mix languages inside one sentence.
+- `benchmarks/mixed_languages.py` reproduces them.
+
 ## 1.1.3 (2026-12-18)
 
 - Contact for commercial licenses: email and Telegram, in the README and in `MODEL_LICENSE`.

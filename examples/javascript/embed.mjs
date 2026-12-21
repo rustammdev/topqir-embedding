@@ -2,7 +2,7 @@ import { pipeline } from "@huggingface/transformers";
 
 const embed = await pipeline("feature-extraction", "rustam1221/topqir-uzbek-embedding", {
   dtype: "q8",
-  revision: "v1.1.3",
+  revision: "v1.1.4",
 });
 
 const documents = [

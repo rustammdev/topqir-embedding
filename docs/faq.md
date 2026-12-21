@@ -30,6 +30,10 @@ About 100 Uzbek words works best, because the model was trained on passages of u
 
 English is close to large multilingual models (90.6 against 91.3 for bge-m3 on Belebele). Russian is clearly weaker (75.0 against 90.0). If Russian is your main language, use a larger multilingual model.
 
+### What about mixed languages?
+
+Uzbek queries with Russian or English words inside the sentence work well, in Latin and in Cyrillic. Uzbek, Russian and English documents can share one index without hurting Uzbek or English queries. The weak case is a fully Russian query against documents in another language. Numbers are in [Benchmarks](benchmarks.md#mixed-languages).
+
 ### Can I use it for classification or clustering?
 
 It was evaluated on retrieval only. It may work for other tasks, but there are no numbers for them yet.

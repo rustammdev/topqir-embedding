@@ -1,0 +1,102 @@
+{
+  "documents": [
+    "Toshkent shahrida ikki xonali kvartiralarning o'rtacha narxi so'nggi yilda sezilarli oshdi, ayniqsa markaziy tumanlarda.",
+    "Bank mijozlari plastik kartani yo'qotgan taqdirda uni mobil ilova orqali darhol bloklashlari mumkin.",
+    "Yangi tartibga ko'ra haydovchilik guvohnomasini almashtirish uchun davlat xizmatlari markaziga murojaat qilinadi.",
+    "Internet tezligi pasayganda provayderga ariza qoldirish va routerni qayta ishga tushirish tavsiya etiladi.",
+    "Xorijga chiqish pasportini rasmiylashtirish muddati o'n ish kunini tashkil etadi.",
+    "Oylik ish haqidan daromad solig'i o'n ikki foiz miqdorida ushlab qolinadi.",
+    "Samarqandga tezyurar poyezd har kuni ertalab jo'naydi va yo'l ikki soatdan sal ko'proq vaqt oladi.",
+    "Kredit olish uchun rasmiy daromad haqida ma'lumotnoma va pasport nusxasi talab qilinadi.",
+    "Bolani bog'chaga joylashtirish uchun ariza elektron navbat tizimi orqali topshiriladi.",
+    "Telefon balansini to'ldirish to'lov ilovalari yoki bankomat orqali amalga oshiriladi.",
+    "Mahsulot nosoz chiqsa, xaridor uni o'n kun ichida do'konga qaytarish huquqiga ega.",
+    "Aeroportga borish uchun shahar markazidan maxsus avtobus har yigirma daqiqada qatnaydi."
+  ],
+  "queries": {
+    "uzbek": [
+      "Toshkentda ikki xonali kvartira narxi qancha?",
+      "Kartani yo'qotsam qanday bloklayman?",
+      "Haydovchilik guvohnomasini qayerda almashtiraman?",
+      "Internet sekin ishlasa nima qilish kerak?",
+      "Xorijga chiqish pasporti necha kunda tayyor bo'ladi?",
+      "Oylikdan qancha soliq ushlanadi?",
+      "Samarqandga poyezd qachon jo'naydi?",
+      "Kredit olish uchun qanday hujjat kerak?",
+      "Bolani bog'chaga qanday joylashtiraman?",
+      "Telefon balansini qanday to'ldiraman?",
+      "Nosoz mahsulotni qaytarsa bo'ladimi?",
+      "Aeroportga avtobus bormi?"
+    ],
+    "uzbek_with_russian_latin": [
+      "Toshkentda dvuxkomnatniy kvartira skolko turadi?",
+      "Kartani poteryat qilsam kak zablokirovat qilaman?",
+      "Prava ni qayerda zamenit qilsa bo'ladi?",
+      "Internet medlenno ishlayapti, chto delat?",
+      "Zagranpasport necha kunda gotov bo'ladi?",
+      "Zarplatadan skolko nalog ushlab qolinadi?",
+      "Samarqandga poezd kogda ketadi?",
+      "Kredit olishga kakie dokumenti kerak?",
+      "Bolani sadikka qanday ustroit qilaman?",
+      "Telefon balansini kak popolnit qilsa bo'ladi?",
+      "Brak tovarni vozvrat qilsa bo'ladimi?",
+      "Aeroportga avtobus xodit qiladimi?"
+    ],
+    "uzbek_with_russian_cyrillic": [
+      "Тошкентда двухкомнатная квартира сколько туради?",
+      "Картани потерять қилсам как заблокировать қиламан?",
+      "Права ни қаерда заменить қилса бўлади?",
+      "Интернет медленно ишлаяпти, что делать?",
+      "Загранпаспорт неча кунда готов бўлади?",
+      "Зарплатадан сколько налог ушлаб қолинади?",
+      "Самарқандга поезд когда кетади?",
+      "Кредит олишга какие документы керак?",
+      "Болани садикка қандай устроить қиламан?",
+      "Телефон балансини как пополнить қилса бўлади?",
+      "Брак товарни возврат қилса бўладими?",
+      "Аэропортга автобус ходит қиладими?"
+    ],
+    "uzbek_with_english": [
+      "Toshkentda two-bedroom apartment price qancha?",
+      "Kartani lost qilsam qanday block qilaman?",
+      "Driver license ni qayerda renew qilaman?",
+      "Internet slow ishlasa nima qilish kerak?",
+      "Passport necha kunda ready bo'ladi?",
+      "Salarydan qancha tax ushlanadi?",
+      "Samarqandga train qachon ketadi?",
+      "Loan olish uchun qanday documents kerak?",
+      "Bolani kindergartenga qanday joylashtiraman?",
+      "Telefon balansini qanday top up qilaman?",
+      "Defective productni return qilsa bo'ladimi?",
+      "Aeroportga bus bormi?"
+    ],
+    "russian": [
+      "Сколько стоит двухкомнатная квартира в Ташкенте?",
+      "Как заблокировать карту, если я её потерял?",
+      "Где заменить водительские права?",
+      "Что делать, если интернет работает медленно?",
+      "За сколько дней готовят загранпаспорт?",
+      "Какой налог удерживают с зарплаты?",
+      "Когда отправляется поезд в Самарканд?",
+      "Какие документы нужны для кредита?",
+      "Как устроить ребёнка в детский сад?",
+      "Как пополнить баланс телефона?",
+      "Можно ли вернуть бракованный товар?",
+      "Ходит ли автобус в аэропорт?"
+    ],
+    "english": [
+      "How much is a two-bedroom apartment in Tashkent?",
+      "How do I block my card if I lose it?",
+      "Where can I replace my driving licence?",
+      "What should I do if the internet is slow?",
+      "How many days does it take to get a travel passport?",
+      "How much tax is withheld from a salary?",
+      "When does the train to Samarkand leave?",
+      "What documents are needed for a loan?",
+      "How do I enrol my child in kindergarten?",
+      "How do I top up my phone balance?",
+      "Can I return a faulty product?",
+      "Is there a bus to the airport?"
+    ]
+  }
+}

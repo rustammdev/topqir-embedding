@@ -35,6 +35,7 @@ This repository contains the `topqir` Python package, runnable examples and the 
 
 - **Accurate on real Uzbek queries.** 58.3% accuracy@1 on natural queries over 120,000 passages, compared with 53.6% for `BAAI/bge-m3`, a model 30 times larger.
 - **One language, two scripts.** Cyrillic is converted to Latin inside the tokenizer. Mixed-script corpora need no preprocessing.
+- **Understands mixed Uzbek.** Uzbek queries with Russian or English words inside the sentence, in either script, find the right document.
 - **Small and fast.** 68 MB as int8 OpenVINO, 4.8 ms per query on a single CPU core. No GPU needed.
 - **Matryoshka vectors.** Use 384, 256 or 128 dimensions and cut index size by up to 3x.
 - **Runs everywhere.** PyTorch, OpenVINO, ONNX Runtime and transformers.js (Node.js and the browser).
@@ -54,6 +55,38 @@ Accuracy@1 in percent: the share of queries for which the correct passage ranks 
 | Model size | | **68 MB** | 2.2 GB | |
 
 The Belebele and Uzbek news rows can be reproduced with one command, see [Benchmarks](https://github.com/rustammdev/topqir-embedding/blob/main/docs/benchmarks.md). With 84 natural queries, the gap to bge-m3 on that benchmark is within the confidence interval. Russian is clearly weaker than in large multilingual models.
+
+### Mixed languages
+
+Belebele has the same 488 passages and 900 questions in every language, so a question in one language can be matched against passages in another.
+
+| Query → passages | **Topqir** | bge-m3 |
+|---|---|---|
+| Uzbek → Uzbek | 83.1 | 84.8 |
+| English → Uzbek | 73.6 | 79.4 |
+| Uzbek → English | 71.8 | 76.9 |
+| Uzbek → Russian | 63.4 | 76.3 |
+| Russian → Uzbek | 54.9 | 80.6 |
+| Russian → English | 57.1 | 86.8 |
+| One index with all three languages, Uzbek query | 84.2 | 85.9 |
+| One index with all three languages, English query | 89.9 | 90.3 |
+| One index with all three languages, Russian query | 75.3 | 89.7 |
+
+In the shared index a result counts when the correct passage is ranked first in any language. Keeping Uzbek, Russian and English documents in one index does not hurt Uzbek or English queries.
+
+Uzbek queries with Russian or English words inside one sentence, as people type them ("Zarplatadan skolko nalog ushlab qolinadi?"), were probed with 12 hand-written questions per style against 12 Uzbek documents and 488 distractors. Queries ranked first:
+
+| Query style | **Topqir** | bge-m3 |
+|---|---|---|
+| Uzbek | 12 / 12 | 12 / 12 |
+| Uzbek with Russian words, Latin script | 12 / 12 | 9 / 12 |
+| Uzbek with Russian words, Cyrillic script | 12 / 12 | 12 / 12 |
+| Uzbek with English words | 12 / 12 | 12 / 12 |
+| Russian query, Uzbek documents | 9 / 12 | 11 / 12 |
+
+This probe is small: it shows a direction, not a proven lead.
+
+Details and the command to reproduce: [Benchmarks](https://github.com/rustammdev/topqir-embedding/blob/main/docs/benchmarks.md#mixed-languages).
 
 ## Installation
 
@@ -102,7 +135,7 @@ Topqir is a standard [Sentence Transformers](https://sbert.net) model:
 ```python
 from sentence_transformers import SentenceTransformer
 
-model = SentenceTransformer("rustam1221/topqir-uzbek-embedding", revision="v1.1.3")
+model = SentenceTransformer("rustam1221/topqir-uzbek-embedding", revision="v1.1.4")
 embeddings = model.encode(["Toshkent metrosi qachon ochilgan?"], normalize_embeddings=True)
 ```
 
@@ -183,14 +216,14 @@ The full guide is in [docs/usage.md](https://github.com/rustammdev/topqir-embedd
 | Languages | Uzbek (Latin and Cyrillic), Russian, English |
 | Prefixes | None. Queries and documents are encoded the same way |
 | Recommended passage length | 80 to 120 words |
-| Model version | v1.1.3 |
+| Model version | v1.1.4 |
 
 Topqir is distilled from large multilingual embedding models and a cross-encoder reranker into a small encoder, then compressed for CPU inference. See the [model card](https://huggingface.co/rustam1221/topqir-uzbek-embedding) for data sources and attribution.
 
 ## Limitations
 
 - **Passage length.** Trained on passages of up to 320 tokens, about 100 Uzbek words. Longer inputs are accepted but were not evaluated; use `chunk`.
-- **Russian** is clearly weaker than in large multilingual models (75.0 against 90.0 for bge-m3 on Belebele).
+- **Russian** is clearly weaker than in large multilingual models (75.0 against 90.0 for bge-m3 on Belebele). A fully Russian query against Uzbek or English documents is the weakest case (54.9 and 57.1 against 80.6 and 86.8). Russian words inside an Uzbek query are handled well.
 - **Tasks.** Evaluated on retrieval only. Clustering, classification and semantic textual similarity were not measured.
 - **Domain.** Training text is mostly web, news and encyclopedic. Law, medicine and other specialised domains may score lower.
 

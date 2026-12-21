@@ -72,6 +72,43 @@ With 84 queries the gap between Topqir and bge-m3 is within the confidence inter
 
 Scores of other models are as reported in arXiv:2612.01794; their settings may differ slightly from ours. Every model above Topqir is at least 8 times larger.
 
+## Mixed languages
+
+Belebele has the same 488 passages and 900 questions in every language, so a question in one language can be matched against passages in another.
+
+| Query → passages | **Topqir** | bge-m3 |
+|---|---|---|
+| Uzbek → Uzbek | 83.1 | 84.8 |
+| English → Uzbek | 73.6 | 79.4 |
+| Uzbek → English | 71.8 | 76.9 |
+| Uzbek → Russian | 63.4 | 76.3 |
+| Russian → Uzbek | 54.9 | 80.6 |
+| Russian → English | 57.1 | 86.8 |
+| One index with all three languages, Uzbek query | 84.2 | 85.9 |
+| One index with all three languages, English query | 89.9 | 90.3 |
+| One index with all three languages, Russian query | 75.3 | 89.7 |
+
+In the shared index a result counts when the correct passage is ranked first in any language. Keeping Uzbek, Russian and English documents in one index does not hurt Uzbek or English queries.
+
+Uzbek queries with Russian or English words inside one sentence, as people type them ("Zarplatadan skolko nalog ushlab qolinadi?"), were probed with 12 hand-written questions per style against 12 Uzbek documents and 488 distractors. Queries ranked first:
+
+| Query style | **Topqir** | bge-m3 |
+|---|---|---|
+| Uzbek | 12 / 12 | 12 / 12 |
+| Uzbek with Russian words, Latin script | 12 / 12 | 9 / 12 |
+| Uzbek with Russian words, Cyrillic script | 12 / 12 | 12 / 12 |
+| Uzbek with English words | 12 / 12 | 12 / 12 |
+| Russian query, Uzbek documents | 9 / 12 | 11 / 12 |
+
+This probe is small: it shows a direction, not a proven lead.
+
+```bash
+python benchmarks/mixed_languages.py
+python benchmarks/mixed_languages.py --model BAAI/bge-m3
+```
+
+The probe questions and documents are in [`benchmarks/code_switching.json`](../benchmarks/code_switching.json).
+
 ## Runtimes
 
 | File | Size | Belebele uz / ru / en | Uzbek news |
